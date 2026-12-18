@@ -12,12 +12,7 @@ fn fizzbuzz(numero: &u32) -> String {
         }
     }
 
-    if risultato.is_empty() {
-        numero.to_string()
-    }
-    else {
-        risultato
-    }
+    if risultato.is_empty() { numero.to_string() } else { risultato }
 }
 
 fn main() {

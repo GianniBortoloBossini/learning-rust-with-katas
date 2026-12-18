@@ -23,6 +23,21 @@ cargo run
 cargo test
 ```
 
+### Leap Years (`leap-years/`)
+
+Calcola i prossimi anni bisestili secondo le regole gregoriane, inclusa l'estensione del ciclo di 4000 anni.
+
+**Caratteristiche**:
+- Regole con `match` e pattern guard, dalla più specifica alla più generale
+- Test esaustivi per ogni caso: divisibile per 4, 100, 400, 4000
+
+**Esecuzione**:
+```bash
+cd leap-years
+cargo run
+cargo test
+```
+
 ## Requisiti
 
 - [Rust](https://www.rust-lang.org/tools/install) (edizione 2024)

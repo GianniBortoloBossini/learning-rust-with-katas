@@ -4,13 +4,12 @@ fn fizzbuzz(numero: &u32) -> String {
         (5, "Buzz"),
         (7, "Bazz")
     ];
-    let mut risultato = String::new();
 
-    for (divisore, testo) in regole {
-        if numero % divisore == 0 {
-            risultato.push_str(testo);
-        }
-    }
+    let risultato: String = 
+        regole.iter()
+              .filter(|(divisore, _)| numero % divisore == 0)
+              .map(|(_, testo)| *testo)
+              .collect();
 
     if risultato.is_empty() { numero.to_string() } else { risultato }
 }
